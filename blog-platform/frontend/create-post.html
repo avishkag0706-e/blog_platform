@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Post</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav id="nav"></nav>
+
+<div class="create-card">
+  <h2>✍️ New Blog Post</h2>
+
+  <label>Title</label>
+  <input type="text" id="title" placeholder="Give your post a title">
+
+  <label>Content</label>
+  <textarea id="content" placeholder="Write your blog post here…" rows="12"></textarea>
+
+  <button class="btn btn-primary" onclick="createPost()">🚀 Publish Post</button>
+</div>
+
+<div id="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
